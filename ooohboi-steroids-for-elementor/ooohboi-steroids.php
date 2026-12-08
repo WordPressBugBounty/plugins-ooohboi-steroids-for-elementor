@@ -2,7 +2,7 @@
 /**
  * Plugin Name: OoohBoi Steroids for Elementor
  * Description: An awesome set of tools/options/settings that extend Elementor default/existing widgets and elements. It keeps the editor tidy, saves valuable resources and improves the workflow.
- * Version:     2.1.28
+ * Version:     2.1.29
  * Author:      OoohBoi
  * Author URI:  https://www.youtube.com/c/OoohBoi
  * Plugin URI:  https://wordpress.org/plugins/ooohboi-steroids-for-elementor/
@@ -11,16 +11,16 @@
  * License URI: http://www.gnu.org/licenses/gpl-3.0
  * Requires at least:      6.0
  * Requires PHP:           7.4
- * Tested up to:           7.0
- * Elementor tested up to: 4.1
- * Elementor Pro tested up to: 4.1
+ * Tested up to:           7.2
+ * Elementor tested up to: 4.4
+ * Elementor Pro tested up to: 4.2
  */
 
 use Elementor\Core\Settings\Manager as SettingsManager;
 
 defined( 'ABSPATH' ) || die(); // Exit if accessed directly.
 
-define( 'OoohBoi_VERSION', '2.1.28' );
+define( 'OoohBoi_VERSION', '2.1.29' );
 define( 'OoohBoi_FILE', __FILE__ );
 define( 'OoohBoi_URL', plugins_url( '/', __FILE__ ) );
 define( 'OoohBoi_PATH', plugin_dir_path( __FILE__ ) );
